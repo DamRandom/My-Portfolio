@@ -125,26 +125,6 @@ const projects = [
     overlayBackground: "#F8F9FA",
   },
   {
-    title: "Yas-Service",
-    image: "/images/projects/yas-services.png",
-    description:
-      "Landing page de servicios que presenta de forma clara envíos de remesas, entregas de paquetes y planificación de viajes.",
-    descriptionEn:
-      "Service landing page clearly presenting remittances, package deliveries and travel planning.",
-    github: "https://github.com/DamRandom/Yas-Service",
-    vercel: "https://yas-service.vercel.app",
-    tags: [
-      "remittances",
-      "packagedelivery",
-      "travelsupport",
-      "nextjs",
-      "serviceplatform",
-    ],
-    overlayLogo: "/images/projects/yas-services-logo.png",
-    overlayBackground: "#0A0F12",
-  },
-
-  {
     title: "Mariner Group Home",
     image: "/images/projects/MGH-shot.png",
     description:
